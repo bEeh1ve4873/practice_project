@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="6beb5a7f-f853-4d15-bb11-bd55ecca1670" name="Alicloud server">
+        <fileTransfer accessType="SFTP" host="47.93.227.153" port="22" sshConfigId="17dff867-1192-4dc6-a027-7000da219e8e" sshConfig="root@47.93.227.153:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
